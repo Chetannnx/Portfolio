@@ -1,0 +1,455 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap');
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: black;
+
+  color: white;
+}
+
+
+
+/* LEFT SIDE */
+
+.left {
+  flex: 1;
+  padding: 92px;
+}
+
+/* PROJECTS */
+
+.projects {
+  margin-top: 40px;
+}
+
+
+/* RIGHT SIDE SKILLS */
+
+.skills {
+  flex: 0.8;
+  background: #1f2a38;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.skills h3 {
+  margin-bottom: 20px;
+}
+
+.skills ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skills li {
+  background: #2b3c52;
+  padding: 12px 18px;
+  margin: 8px 0;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.skills li:hover {
+  background: #00e5ff;
+  color: black;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+
+  .container {
+    flex-direction: column;
+  }
+
+}
+
+/* ASCII RIGHT SIDE */
+
+.ascii {
+  display: flex;
+
+  font-family: "Geist Mono", monospace;
+
+  font-size: 25px;
+  /* bigger text */
+  line-height: 28.8px;
+
+  color: #3a3a3a;
+  opacity: 1;
+
+  mask-image:
+    linear-gradient(to right, transparent 15%, black 100%),
+    linear-gradient(to top, transparent 0%, black 15%);
+
+  mask-composite: intersect;
+  -webkit-mask-composite: destination-in;
+
+  /* mask-image:linear-gradient(to bottom, transparent, black 20%, black 80%, transparent); */
+}
+
+.ascii pre {
+  margin: 0;
+}
+
+.ascii pre {
+  margin: 0;
+  white-space: pre;
+  margin-left: 655px;
+}
+
+/*=============================================================================*/
+
+/* GLASS NAVBAR */
+.navbar a {
+  font-family: "Geist Mono", monospace;
+  color: #404040;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar {
+  position: fixed;
+  top: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 30px;
+  border-radius: 50px;
+  z-index: 1000;
+}
+
+/* NAV ITEMS */
+
+.navbar ul {
+  display: flex;
+  gap: 95px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+
+/*=============================================================================*/
+
+
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+
+
+/* LEFT TEXT */
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 300px;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.hero-text h1,
+.hero-text h2 {
+  margin: 0;
+}
+
+.hero-text h1 {
+  line-height: 1;
+  font-family: 'Instrument Serif', Serif;
+  font-weight: 400;
+  font-size: 48px;
+}
+
+.hero-text h2 {
+  line-height: 1;
+  font-family: 'Instrument Serif', Serif;
+  font-weight: 400;
+  font-size: 48px;
+  color: rgba(255, 162, 69, 0.91);
+}
+
+.hero-text p {
+  line-height: 1.5;
+  font-family: "Geist Mono", monospace;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  color: #484848;
+  max-width: 720px;
+}
+
+/* RIGHT SIDE IMAGE */
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 300px;
+  border-radius: 50%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+
+.projects-section{
+  width:100%;
+  min-height:100vh;
+  background:black;
+
+  opacity:0;
+  transform:translateY(120px);
+
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s ease;
+}
+.projects-section.show{
+  opacity:1;
+  transform:translateY(0);
+  transition-timing-function:ease-in;
+}
+
+/* SCROLL UP (ease-out) */
+
+/* .projects-section.hide{
+  opacity:0;
+  transform:translateY(120px);
+  transition-timing-function:ease-out;
+} */
+
+.projects-title,
+.project-section p{
+  margin: 0;
+}
+
+/* TITLE */
+.projects-title{
+  /* padding-top: 20px;
+  padding-left: 110px; */
+    position: absolute;
+    left: 5%;
+    top: 20%;
+  font-size:42px;
+  font-weight: 400;
+  font-family:'Instrument Serif', serif;
+  color:rgba(255, 162, 69, 0.91);
+  justify-content: center;
+}
+
+.projects-intro{
+  /* margin-left:110px;
+  margin-top:10px; */
+  position: absolute;
+    top: 25%;
+    left: 5%;
+  max-width:750px;
+  font-size:16px;
+  line-height:1.6;
+  color:#989898;
+  font-family:"Geist Mono", monospace;
+}
+
+/* GRID */
+
+.project-grid {
+  position: absolute;
+  top: 37%;
+  right: 5%;
+  left: 5%;
+  display: grid;
+  /* padding: 50px 80px; */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 35px;
+}
+
+/* PROJECT CARD */
+
+/* CARD */
+
+.project-card{
+  padding:35px;
+  border-radius:18px;
+  transition:0.35s ease;
+  backdrop-filter:blur(10px);
+}
+
+
+.project-card h3{
+  font-family: 'Instrument Serif', serif;
+  font-weight: 50;
+  font-size:22px;
+  margin-bottom:15px;
+  color:white;
+}
+
+/* DESCRIPTION */
+
+.project-desc{
+  font-family:"Geist Mono", monospace;
+  font-size:14px;
+  color:#989898;
+  line-height:1.6;
+  margin-bottom:15px;
+  text-align: justify;
+}
+
+/* TECHNOLOGY TAGS */
+
+.project-tech{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  list-style:none;
+  padding:0;
+  margin-bottom:15px;
+}
+
+.project-tech li{
+
+  font-size:12px;
+
+  background:#111;
+
+  border:1px solid rgba(255,255,255,0.15);
+
+  padding:6px 10px;
+
+  border-radius:8px;
+
+  font-family:"Geist Mono", monospace;
+
+  color:#22d3ee;
+}
+
+/* FEATURES */
+
+.project-features{
+  font-size:13px;
+  color:#94a3b8;
+  line-height:1.6;
+}
+
+/* ============================= */
+/* OUR PROJECTS FOOTER */
+/* ============================= */
+
+.projects-footer{
+  position:absolute;
+  top: 80%;
+  left:0;
+  width:100%;
+  text-align:center;
+}
+
+/* TITLE */
+
+.our-projects-title{
+  font-family:"Geist Mono", monospace;
+  /* font-weight: 300; */
+  font-size:17px;
+  color:#484848;
+  letter-spacing: 60px;
+}
+
+
+
+
+/* ========================= */
+/* SKILLS SECTION */
+/* ========================= */
+
+.skills-section{
+  width:100%;
+  min-height:100vh;
+  background:black;
+  position:relative;
+
+  opacity:0;
+  transform:translateY(120px);
+
+  transition:opacity 0.9s ease, transform 0.9s ease;
+}
+
+.skills-section.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* TITLE */
+
+.skills-title{
+  margin: 0;
+  position:absolute;
+  top:20%;
+  left:5%;
+  font-weight: 300;
+  font-size:42px;
+  font-family:'Instrument Serif', serif;
+  color:rgba(255,162,69,0.91);
+}
+
+/* INTRO */
+
+.skills-intro{
+  position:absolute;
+  top:25%;
+  left:5%;
+  max-width:700px;
+
+  font-family:"Geist Mono", monospace;
+  color:#989898;
+}
+
+/* GRID */
+
+.skills-grid{
+  position:absolute;
+  top:40%;
+  left:5%;
+  right:5%;
+
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:35px;
+}
+
+/* CARD */
+
+.skill-card{
+  padding:35px;
+  border-radius:18px;
+  backdrop-filter:blur(10px);
+}
+
+.skill-card h3{
+  font-family:'Instrument Serif', serif;
+  font-size:22px;
+  font-weight: 50;
+}
+
+.skill-desc{
+  font-family:"Geist Mono", monospace;
+  color:#989898;
+}
+.skill-card ul{
+  font-family: "Geist Mono", monospace;
+  font-size: 14px;
+  color: #989898;
+}
